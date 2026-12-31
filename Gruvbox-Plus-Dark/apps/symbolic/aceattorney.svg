@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="16"
+   height="16"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="aceattorney.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="32"
+     inkscape:cx="6.921875"
+     inkscape:cy="9.921875"
+     inkscape:window-width="1920"
+     inkscape:window-height="1044"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g13-1" />
+  <defs
+     id="defs1">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text { color:#ebdbb2; } .ColorScheme-Highlight { color:#458588; }</style>
+  </defs>
+  <g
+     id="g13-1"
+     transform="matrix(0.02436404,0,0,0.02436404,2.2109823,2.2109823)"
+     style="isolation:isolate;fill:#ebdbb2;fill-opacity:1">
+	<g
+   id="XMLID_22_"
+   style="fill:#ebdbb2;fill-opacity:1">
+		<g
+   id="g6-9"
+   style="fill:#ebdbb2;fill-opacity:1">
+			<path
+   style="fill:#ebdbb2;fill-opacity:1"
+   d="m 237.61,13.25 c 9.92,0 17.99,8.07 17.99,17.99 0,9.92 -8.07,17.99 -17.99,17.99 -9.92,0 -18,-8.07 -18,-17.99 0,-9.92 8.08,-17.99 18,-17.99 z"
+   id="path1" />
+
+			<path
+   style="fill:#ebdbb2;fill-opacity:1"
+   d="M 380.3,115.99 H 94.91 c 1.95,-6.49 7.98,-11.23 15.1,-11.23 H 365.2 c 7.12,0 13.15,4.74 15.1,11.23 z"
+   id="path2-1" />
+
+			<path
+   style="fill:#ebdbb2;fill-opacity:1"
+   d="M 243.22,61.71 V 91.76 H 231.99 V 61.71 c 1.82,0.34 3.7,0.52 5.62,0.52 1.91,0 3.79,-0.18 5.61,-0.52 z"
+   id="path3" />
+
+			<rect
+   x="231.99001"
+   y="128.99001"
+   style="fill:#ebdbb2;fill-opacity:1"
+   width="11.23"
+   height="177.77"
+   id="rect3" />
+
+			<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="121.68,447.98 353.54,447.98 360.64,447.98 360.64,461.96 114.58,461.96 114.58,447.98 "
+   id="polygon3" />
+
+			<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="216.09,421 259.12,421 347.04,421 347.04,434.98 128.18,434.98 128.18,421 "
+   id="polygon4" />
+
+			<path
+   style="fill:#ebdbb2;fill-opacity:1"
+   d="M 252.62,319.76 V 408 h -30.03 v -88.24 h 2.83 c 0.02,0 0.04,0.01 0.07,0.01 h 24.23 c 0.02,0 0.04,-0.01 0.07,-0.01 z"
+   id="path4-3" />
+
+			<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="450.02,256.84 433.27,285.85 341.65,285.85 324.9,256.84 "
+   id="polygon5" />
+
+			<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="150.31,256.84 133.56,285.85 41.94,285.85 25.19,256.84 "
+   id="polygon6" />
+
+			<path
+   style="fill:#ebdbb2;fill-opacity:1"
+   d="m 466.91,247.09 c 0.58,1.01 0.87,2.13 0.87,3.25 0,1.13 -0.29,2.25 -0.87,3.25 l -24.26,42.01 c -1.16,2.02 -3.3,3.25 -5.62,3.25 H 337.9 c -2.32,0 -4.47,-1.23 -5.63,-3.25 l -24.25,-42.01 c -0.58,-1 -0.87,-2.12 -0.87,-3.25 0,-1.12 0.29,-2.24 0.87,-3.25 l 68.19,-118.1 H 256.22 v 177.77 h 2.9 c 3.59,0 6.5,2.91 6.5,6.5 V 408 h 87.92 c 3.59,0 6.5,2.91 6.5,6.5 v 20.48 h 7.1 c 3.59,0 6.5,2.91 6.5,6.5 v 26.98 c 0,3.58 -2.91,6.5 -6.5,6.5 H 108.08 c -3.59,0 -6.5,-2.92 -6.5,-6.5 v -26.98 c 0,-3.59 2.91,-6.5 6.5,-6.5 h 7.1 V 414.5 c 0,-3.59 2.91,-6.5 6.5,-6.5 h 87.91 v -94.74 c 0,-3.59 2.91,-6.5 6.5,-6.5 h 2.9 V 128.99 H 99.01 l 68.19,118.1 c 0.58,1.01 0.87,2.13 0.87,3.25 0,1.13 -0.29,2.25 -0.87,3.25 l -24.26,42.01 c -1.16,2.02 -3.3,3.25 -5.63,3.25 H 38.19 c -2.32,0 -4.47,-1.23 -5.63,-3.25 L 8.3,253.6 v -0.01 c -1.16,-2.01 -1.16,-4.48 0,-6.5 L 81.25,120.52 c 0,-15.86 12.9,-28.76 28.76,-28.76 H 218.99 V 56 c -7.51,-5.66 -12.38,-14.65 -12.38,-24.76 0,-17.09 13.91,-30.99 31,-30.99 17.09,0 30.99,13.9 30.99,30.99 0,10.11 -4.87,19.1 -12.38,24.76 V 91.76 H 365.2 c 15.86,0 28.76,12.9 28.76,28.76 z M 450.02,243.84 387.46,135.49 324.9,243.84 Z m -16.75,42.01 16.75,-29.01 H 324.9 l 16.75,29.01 z M 94.91,115.99 H 380.3 c -1.95,-6.49 -7.98,-11.23 -15.1,-11.23 H 110.01 c -7.12,0 -13.15,4.74 -15.1,11.23 z m 265.73,345.97 v -13.98 h -7.1 -231.86 -7.1 v 13.98 z m -13.6,-26.98 V 421 h -87.92 -43.03 -87.91 v 13.98 z M 252.62,408 v -88.24 h -2.83 c -0.03,0 -0.05,0.01 -0.07,0.01 h -24.23 c -0.03,0 -0.05,-0.01 -0.07,-0.01 h -2.83 V 408 Z M 255.6,31.24 c 0,-9.92 -8.07,-17.99 -17.99,-17.99 -9.92,0 -18,8.07 -18,17.99 0,9.92 8.08,17.99 18,17.99 9.92,0 17.99,-8.07 17.99,-17.99 z M 243.22,306.76 V 128.99 h -11.23 v 177.77 z m 0,-215 V 61.71 c -1.82,0.34 -3.7,0.52 -5.61,0.52 -1.92,0 -3.8,-0.18 -5.62,-0.52 V 91.76 Z M 150.31,243.84 87.75,135.49 25.19,243.84 Z m -16.75,42.01 16.75,-29.01 H 25.19 l 16.75,29.01 z"
+   id="path6-5" />
+
+		</g>
+
+		<g
+   id="g7-2"
+   style="fill:#ebdbb2;fill-opacity:1">
+		</g>
+
+	</g>
+
+	<path
+   style="fill:#ebdbb2;fill-opacity:1"
+   d="m 237.61,37.74 c 1.71,0 3.38,-0.69 4.59,-1.9 1.21,-1.22 1.91,-2.89 1.91,-4.6 0,-1.71 -0.7,-3.38 -1.91,-4.6 -1.21,-1.21 -2.88,-1.9 -4.59,-1.9 -1.71,0 -3.39,0.69 -4.6,1.9 -1.21,1.21 -1.9,2.89 -1.9,4.6 0,1.71 0.69,3.39 1.9,4.6 1.21,1.21 2.89,1.9 4.6,1.9 z"
+   id="path7-6" />
+
+	<g
+   id="g12"
+   style="fill:#ebdbb2;fill-opacity:1">
+		<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="72.61,256.84 61.22,285.85 47.25,285.85 58.65,256.84 "
+   id="polygon7" />
+
+		<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="94.69,256.84 83.3,285.85 69.33,285.85 80.73,256.84 "
+   id="polygon8" />
+
+		<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="424.3,256.84 412.91,285.85 398.94,285.85 410.34,256.84 "
+   id="polygon9" />
+
+		<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="299.49,421 294,434.98 280.04,434.98 285.53,421 "
+   id="polygon10" />
+
+		<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="319.15,421 313.66,434.98 299.7,434.98 305.19,421 "
+   id="polygon11" />
+
+		<polygon
+   style="fill:#ebdbb2;fill-opacity:1"
+   points="172.39,447.98 166.9,461.96 152.94,461.96 158.43,447.98 "
+   id="polygon12" />
+
+	</g>
+
+</g>
+</svg>
